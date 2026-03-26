@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Brian
+- 👋 Hi, I’m Bo
 - 🪐 I’m interested in HCI, Learning Science, and Vis.
 - 🌍 Meet me at www.boshui.site
 
