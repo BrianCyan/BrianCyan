@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Bo
-- 🪐 I’m interested in HCI, Learning Science, and Vis.
+- 🪐 I’m interested in HCI, Learning Sciences, and Vis.
 - 🌍 Meet me at [boshui.us](https://www.boshui.us)
 
 <!---
